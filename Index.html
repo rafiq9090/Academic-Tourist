@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tourist Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white py-3 shadow-sm">
+  <div class="container">
+  
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <i class="fa-solid fa-location-dot me-2 text-success fs-4"></i>
+      <span class="fw-bold fs-4 text-success">Tourist</span>
+    </a>
+
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+ 
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="Index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html">About</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="services.html">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="packages.html">Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+        <li class="nav-item ms-lg-3">
+          <a class="btn btn-success rounded-pill px-4 fw-semibold" href="account.php">My Account</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<header class="hero-section text-center text-white d-flex align-items-center">
+  <div class="container">
+    <h1 class="fw-bold mb-3">Enjoy Your Vacation With Us</h1>
+    <p class="lead mb-4">Tempor erat elitr rebum at clita diam amet diam et eos erat ipsum lorem sit</p>
+    
+    <div class="input-group hero-search mx-auto" id="hero-search">
+      <input type="text" class="form-control form-control-lg" id="heroSearchInput" placeholder="Eg: Cox's Bazar or Sylhet">
+      <button class="btn btn-success px-4" id="heroSearchBtn">Search</button>
+    </div>
+  </div>
+</header>
+
+
+<section class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <img src="images/about_us.jpg" class="img-fluid rounded" alt="About Us">
+      </div>
+
+      <div class="col-lg-6">
+        <h5 class="text-success position-relative section-subtitle">ABOUT US</h5>
+        <h2>Welcome to <span class="text-success fw-bold">Tourist</span></h2>
+        <p class="mb-3">
+          Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit.
+        </p>
+        <p class="mb-4">
+          Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit.
+        </p>
+
+        <div class="row">
+          <div class="col-md-6">
+            <ul class="list-unstyled feature-list">
+
+              <li><i class="fa-solid fa-arrow-right"></i></i>First Class Flights</li>
+              <li><i class="fa-solid fa-arrow-right"></i></i>5 Star Accommodations</li>
+              <li><i class="fa-solid fa-arrow-right"></i></i>150 Premium City Tours</li>
+            </ul>
+          </div>
+          <div class="col-md-6">
+            <ul class="list-unstyled feature-list">
+              <li><i class="fa-solid fa-arrow-right"></i></i>Handpicked Hotels</li>
+              <li><i class="fa-solid fa-arrow-right"></i></i>Latest Model Vehicles</li>
+              <li><i class="fa-solid fa-arrow-right"></i></i>24/7 Service</li>
+            </ul>
+          </div>
+        </div>
+
+        <a href="#" class="btn btn-success px-4 py-2 mt-3 fw-bold">Read More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="py-5 bg-light">
+    <div class="container">
+      <div class="section-title">
+        <h6>SERVICES</h6>
+        <h2>Our Services</h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-globe"></i>
+            <h5>WorldWide Tours</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-hotel"></i>
+            <h5>Hotel Reservation</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-user"></i>
+            <h5>Travel Guides</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-cogs"></i>
+            <h5>Event Management</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-globe"></i>
+            <h5>WorldWide Tours</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-hotel"></i>
+            <h5>Hotel Reservation</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-user"></i>
+            <h5>Travel Guides</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+          <div class="service-box text-center">
+            <i class="fa-solid fa-cogs"></i>
+            <h5>Event Management</h5>
+            <p>Diam elitr kasd sed at elitr sed ipsum justo dolor sed clita amet diam</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    
+  </section>
+
+<section class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Popular Destination</h2>
+    <div class="row g-4">
+
+      <div class="col-lg-7">
+        <div class="row g-6">
+          <div class="col-12">
+            <div class="destination-box position-relative">
+              <img src="images/destination-1.jpg" class="img-fluid w-100 rounded" alt="Thailand">
+              <span class="badge bg-danger text-white position-absolute top-0 start-0 m-2">30% OFF</span>
+              <span class="badge bg-light text-success fw-bold position-absolute bottom-0 end-0 m-2">Thailand</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="destination-box position-relative">
+              <img src="images/destination-2.jpg" class="img-fluid w-100 rounded" alt="Malaysia">
+              <span class="badge bg-danger text-white position-absolute top-0 start-0 m-2">25% OFF</span>
+              <span class="badge bg-light text-success fw-bold position-absolute bottom-0 end-0 m-2">Malaysia</span>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="destination-box position-relative">
+              <img src="images/destination-3.jpg" class="img-fluid w-100 rounded" alt="Australia">
+              <span class="badge bg-danger text-white position-absolute top-0 start-0 m-2">35% OFF</span>
+              <span class="badge bg-light text-success fw-bold position-absolute bottom-0 end-0 m-2">Australia</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="row g-4">
+        <div class="destination-box position-relative h-100">
+          <img src="images/destination-4.jpg" class="img-fluid w-100 rounded h-100 object-fit-cover" alt="Indonesia">
+          <span class="badge bg-danger text-white position-absolute top-0 start-0 m-2">20% OFF</span>
+          <span class="badge bg-light text-success fw-bold position-absolute bottom-0 end-0 m-2">Indonesia</span>
+        </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="text-center mb-5">
+      <h6 class="text-success fw-bold text-uppercase">Packages</h6>
+      <h2 class="fw-bold">Awesome Packages</h2>
+    </div>
+    <div class="row g-4" id="home-dynamic-packages"></div>
+  </div>
+</section>
+
+<section class="booking-section text-white">
+  <div class="container py-5">
+    <div class="row g-5 align-items-center">
+      
+      <div class="col-lg-6">
+        <h6 class="text-uppercase">Booking</h6>
+        <h2 class="fw-bold display-5">Online Booking</h2>
+        <p class="mb-3">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit.</p>
+        <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+        <a href="#" class="btn btn-outline-light px-4 py-2">Read More</a>
+      </div>
+
+      <div class="col-lg-6">
+        <form class="bg-white text-dark p-4 rounded shadow-sm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control" placeholder="Your Email">
+            </div>
+            <div class="col-md-6">
+              <input type="text" class="form-control" placeholder="Date & Time">
+            </div>
+            <div class="col-md-6">
+              <select class="form-select">
+                <option selected>Select a place</option>
+                <option value="1">Dhaka</option>
+                <option value="2">Cox's Bazar</option>
+                <option value="3">Sundarbans</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <textarea class="form-control" rows="3" placeholder="Special Request"></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-success w-100 fw-bold">Book Now</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="py-5 bg-white">
+  <div class="container text-center">
+    <h6 class="text-success section-subtitle">TRAVEL GUIDE</h6>
+    <h2 class="fw-bold mb-5">Meet Our Guide</h2>
+
+    <div class="row g-4">
+    
+      <div class="col-md-6 col-lg-3">
+        <div class="team-card p-3 shadow-sm">
+          <img src="images/guide1.jfif" class="img-fluid mb-3" alt="John Doe">
+          <div class="social-icons mb-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <h5 class="fw-bold mb-1">Md Nazmul Hossain</h5>
+          <small class="text-muted">Tour Guide</small>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="team-card p-3 shadow-sm">
+          <img src="images/RR.png" class="img-fluid mb-3" alt="Md Rafiqul Islam">
+          <div class="social-icons mb-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <h5 class="fw-bold mb-1">Md Rafiqul Islam </h5>
+          <small class="text-muted">Tour Guide</small>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3">
+        <div class="team-card p-3 shadow-sm">
+          <img src="images/PP.jpg" class="img-fluid mb-3" alt="Prantik Paul">
+          <div class="social-icons mb-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <h5 class="fw-bold mb-1">Prantik Paul</h5>
+          <small class="text-muted">Tour Guide</small>
+        </div>
+      </div>
+
+  
+      <div class="col-md-6 col-lg-3">
+        <div class="team-card p-3 shadow-sm">
+          <img src="images/WW.jpg" class="img-fluid mb-3" alt="Rasal">
+          <div class="social-icons mb-3">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+          <h5 class="fw-bold mb-1">Md. Rasal</h5>
+          <small class="text-muted">Tour Guide</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h5>Company</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white">About Us</a></li>
+          <li><a href="#" class="text-white">Contact Us</a></li>
+          <li><a href="#" class="text-white">Privacy Policy</a></li>
+          <li><a href="#" class="text-white">Terms & Condition</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h5>Contact</h5>
+        <p>SEU, Dhaka, Bangladesh</p>
+        <p>+88016 36852859</p>
+        <p>info@example.com</p>
+      </div>
+
+      <div class="col-md-4">
+        <h5>Newsletter</h5>
+        <input type="email" class="form-control mb-2" placeholder="Your email">
+        <button class="btn btn-success w-100">Signup</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Chatbot HTML -->
+<div class="chatbot-container shadow-lg" id="chatbot">
+  <div class="chat-header d-flex justify-content-between align-items-center p-2 bg-success text-white">
+    <span><i class="fa-solid fa-robot me-2"></i>Ask AI</span>
+    <button class="btn btn-sm text-white" onclick="toggleChat()"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="chat-body p-3 display-inline" id="chatBody">
+    <!-- Messages will appear here -->
+  </div>
+  <div class="chat-footer p-2 border-top">
+    <input type="text" class="form-control" id="userMessage" placeholder="Type your message...">
+    <button class="btn btn-success mt-2" onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<!-- Theme Toggle Button -->
+<button class="theme-toggle-button btn btn-outline-secondary rounded-circle shadow" id="theme-toggle" onclick="toggleTheme()">
+  <i class="fa-solid fa-moon" id="theme-icon"></i>
+</button>
+
+<!-- Chatbot Toggle Button -->
+<button class="chat-toggle-button btn btn-success rounded-circle shadow" onclick="toggleChat()">
+  <i class="fa-solid fa-robot"></i>
+</button>
+
+<script>
+  // Hero search: redirect to standalone results page
+  document.addEventListener('DOMContentLoaded', function () {
+    // Store last parsed booking intent for follow-up confirmations
+    window.__lastBookingIntent = null;
+    const input = document.getElementById('heroSearchInput');
+    const btn = document.getElementById('heroSearchBtn');
+    // Chat: send on Enter
+    const chatInput = document.getElementById('userMessage');
+    async function performSearch() {
+      const q = (input.value || '').trim();
+      if (q) {
+        window.location.href = 'search_results.php?q=' + encodeURIComponent(q);
+      }
+    }
+    if (btn) btn.addEventListener('click', function(e){ e.preventDefault(); performSearch(); });
+    if (input) input.addEventListener('keypress', function(e){ if (e.key === 'Enter'){ e.preventDefault(); performSearch(); }});
+    if (chatInput) chatInput.addEventListener('keydown', function(e){
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        sendMessage();
+      }
+    });
+  });
+  async function sendMessage() {
+    const userInput = document.getElementById("userMessage").value.trim();
+    const chatBody = document.getElementById("chatBody");
+
+    if (!userInput) return;
+
+    chatBody.innerHTML += `<div class="text-end mb-2"><span class="badge bg-success">${userInput}</span></div>`;
+    document.getElementById("userMessage").value = "";
+
+    // --- Travel Prompt (customized) ---
+    const travelPrompt = `Create a detailed travel plan based on these preferences: ${userInput}.
+    
+    Please respond with a pragraph and list the recommendation object containing:
+    - itinerary: A detailed day-by-day itinerary
+    - recommendations: An array of 3-5 specific recommendations
+    - estimatedCost: An estimated total cost range the cost will be in Bangladeshi currency. if he want to see the other currency please do it as well.
+    
+    Make it personalized and practical.`;
+
+    // Show "thinking" message
+    chatBody.innerHTML += `<div class="text-start mb-2"><span class="badge bg-secondary">Thinking...</span></div>`;
+    chatBody.scrollTop = chatBody.scrollHeight;
+
+    try {
+      const OPENROUTER_API_KEY = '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';
+      const SITE_URL = window.location.origin;
+      const SITE_NAME = 'Tourist';
+      const MODEL = 'openai/gpt-4o-mini';
+      
+      // Check if user is logged in
+      let isLoggedIn = false;
+      try {
+        const loginCheck = await fetch('dashboard.php');
+        isLoggedIn = loginCheck.ok && loginCheck.url.includes('dashboard.php');
+      } catch (e) {
+        console.log('Login check failed:', e);
+      }
+
+      // Prepare site-aware system context so the AI guides based on this website content
+      // const siteMeta = 'You are the helpful assistant for the Tourist website ONLY. Answer strictly based on this site\'s content (services, packages, destinations, booking flow). If a question is unrelated or cannot be answered from site content, respond: "I can help with information about our travel services and packages only." Do not discuss external topics, news, or other sites. Keep answers concise and friendly. When relevant, recommend specific packages and invite the user to book.';
+      
+      const siteMeta = 'You are the helpful assistant for the Tourist website ONLY. Answer strictly based on this site\'s content (services, packages, destinations, booking flow).recommend specific packages and invite the user to book.';
+      if (siteMeta==="book"){
+        console.log("booked")
+      }
+
+      let packageContext = '';
+      try {
+        const ctxRes = await fetch('packages_api.php');
+        const ctxData = await ctxRes.json();
+        if (ctxData && ctxData.success && Array.isArray(ctxData.packages)) {
+          const lines = ctxData.packages.slice(0, 30).map(p => `- ${p.title} (${p.location}), ${p.duration_days}d, group ${p.group_size}, ৳${p.price}`);
+          packageContext = lines.join('\n');
+        }
+      } catch (e) {}
+      const systemMessage = siteMeta + (packageContext ? ('\nAvailable packages (sample):\n' + packageContext) : '');
+
+      // If the user input contains an image URL, send multimodal; otherwise send plain text
+      const urlMatch = (userInput || '').match(/https?:\/\/[^\s]+\.(png|jpg|jpeg|gif|webp)/i);
+      const messages = urlMatch
+        ? [
+            { role: 'system', content: systemMessage },
+            {
+              role: 'user',
+              content: [
+                { type: 'text', text: (userInput || '').replace(urlMatch[0], '').trim() || 'Please describe this image.' },
+                { type: 'image_url', image_url: { url: urlMatch[0] } }
+              ]
+            }
+          ]
+        : [
+            { role: 'system', content: systemMessage },
+            { role: 'user', content: userInput }
+          ];
+
+      const payload = { model: MODEL, messages };
+
+      const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Authorization': `Bearer ${OPENROUTER_API_KEY}`,
+          'HTTP-Referer': SITE_URL,
+          'X-Title': SITE_NAME,
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(payload)
+      });
+
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.error?.message || `Request failed (${res.status})`);
+      }
+      const data = await res.json();
+      console.log(data);
+
+      // Remove "Thinking..."
+      chatBody.lastElementChild.remove();
+
+      let aiReply = data.choices?.[0]?.message?.content || (data.message || 'No response');
+
+      // Attempt lightweight booking intent: phrases like "book <location> on <date> for <N>"
+      try {
+        const rawText = (userInput || '').trim();
+        const intentText = rawText.toLowerCase();
+        console.log('Checking booking intent for:', rawText);
+        
+        // More permissive: capture mixed-case location until the date keyword
+        const bookMatch = rawText.match(/\bbook\s+(.+?)\s+(?:on|at|for)\s+(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{2,4}|\d{4}-\d{2}-\d{2}|\d{1,2}[\/.-]\d{1,2}[\/.-]\d{2,4})\s+(?:for\s+)?(\d{1,3})\s*(?:people|persons|person)?\b/i);
+        console.log('Book match result:', bookMatch);
+        
+        if (bookMatch) {
+          const loc = bookMatch[1].trim();
+          const dateStr = bookMatch[2].trim();
+          const people = parseInt(bookMatch[3], 10) || 1;
+          console.log('Booking details:', { location: loc, date: dateStr, people: people });
+          
+          // Save for possible follow-up confirmation
+          window.__lastBookingIntent = { location: loc, start_date: dateStr, num_people: people };
+          
+          if (!isLoggedIn) {
+            aiReply += `\n\n❌ Please log in to complete booking. You can log in from the top navigation.`;
+          } else {
+            const resp = await fetch('booking_from_chat.php', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({ location: loc, start_date: dateStr, num_people: people })
+            });
+            
+            console.log('Booking response status:', resp.status);
+            const b = await resp.json();
+            console.log('Booking response data:', b);
+            
+            if (b && b.success) {
+              aiReply += `\n\n✅ Booking request created (ID: ${b.booking_id}). You can see it in your dashboard.`;
+            } else if (resp.status === 401) {
+              aiReply += `\n\n❌ Please log in to complete booking.`;
+            } else {
+              aiReply += `\n\n❌ Booking failed: ${b.error || 'Unknown error'}`;
+            }
+          }
+        } else if (/^(yes|confirm|please confirm|go ahead|confirm it)\b/i.test(intentText) && window.__lastBookingIntent) {
+          // Handle short confirmation using last stored intent
+          const last = window.__lastBookingIntent;
+          console.log('Processing confirmation for:', last);
+          
+          if (!isLoggedIn) {
+            aiReply += `\n\n❌ Please log in to complete booking. You can log in from the top navigation.`;
+          } else {
+            const resp2 = await fetch('booking_from_chat.php', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(last)
+            });
+            
+            console.log('Confirmation response status:', resp2.status);
+            const b2 = await resp2.json();
+            console.log('Confirmation response data:', b2);
+            
+            if (b2 && b2.success) {
+              aiReply += `\n\n✅ Booking confirmed (ID: ${b2.booking_id}) for ${last.location} on ${last.start_date} for ${last.num_people} people.`;
+              // Clear stored intent after success
+              window.__lastBookingIntent = null;
+            } else if (resp2.status === 401) {
+              aiReply += `\n\n❌ Please log in to complete booking.`;
+            } else {
+              aiReply += `\n\n❌ Sorry, I couldn't confirm the booking: ${b2.error || 'Unknown error'}`;
+            }
+          }
+        }
+      } catch (e) {
+        console.error('Booking error:', e);
+      }
+
+      // Try to pretty-print JSON if valid
+      try {
+        const parsed = JSON.parse(aiReply);
+        aiReply = `<pre class="bg-light p-2 rounded text-start">${JSON.stringify(parsed, null, 2)}</pre>`;
+      } catch {
+        aiReply = `${aiReply}`;
+      }
+
+      // Show AI response
+      chatBody.innerHTML += `
+  <div class="chat-bubble ai-bubble">${aiReply}</div>
+`;
+      chatBody.scrollTop = chatBody.scrollHeight;
+      
+    } catch (error) {
+      console.error("Error:", error);
+      chatBody.innerHTML += `<div class="text-start text-danger mb-2">Error: ${error.message}</div>`;
+    }
+  }
+
+
+  function toggleChat() {
+    const chatbot = document.getElementById("chatbot");
+    chatbot.classList.toggle("d-none");
+  }
+</script>
+
+
+<script>
+  // Theme Toggle Functionality
+  function toggleTheme() {
+    const body = document.body;
+    const themeIcon = document.getElementById('theme-icon');
+    const currentTheme = body.getAttribute('data-theme');
+    
+    if (currentTheme === 'dark') {
+      body.setAttribute('data-theme', 'light');
+      themeIcon.className = 'fa-solid fa-moon';
+      localStorage.setItem('theme', 'light');
+    } else {
+      body.setAttribute('data-theme', 'dark');
+      themeIcon.className = 'fa-solid fa-sun';
+      localStorage.setItem('theme', 'dark');
+    }
+  }
+
+  // Load saved theme on page load
+  document.addEventListener('DOMContentLoaded', function() {
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    const body = document.body;
+    const themeIcon = document.getElementById('theme-icon');
+    
+    body.setAttribute('data-theme', savedTheme);
+    themeIcon.className = savedTheme === 'dark' ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+    
+    // Navigation active link functionality
+    const navLinks = document.querySelectorAll(".navbar-nav .nav-link");
+    const currentPath = window.location.pathname;
+
+    navLinks.forEach(function (link) {
+      if (link.getAttribute("href") === currentPath) {
+        link.classList.add("active");
+      } else {
+        link.classList.remove("active");
+      }
+    });
+  });
+
+  function toggleChat() {
+    const chatbot = document.getElementById("chatbot");
+    chatbot.style.display = chatbot.style.display === "flex" ? "none" : "flex";
+  }
+
+  // Button functionality
+  document.addEventListener('DOMContentLoaded', function() {
+    // Initialize search functionality first
+    initializeSearch();
+    
+    // Book Now buttons
+    const bookNowButtons = document.querySelectorAll('a[href="#"]');
+    bookNowButtons.forEach(button => {
+      if (button.textContent.includes('Book Now')) {
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          const packageName = this.closest('.package-box').querySelector('h4').textContent;
+          const location = this.closest('.package-box').querySelector('.flex-fill').textContent.trim();
+          alert(`Booking ${packageName} for ${location}!\n\nYou will be redirected to the booking page.`);
+          // In a real application, this would redirect to a booking form
+          // window.location.href = 'booking.html?package=' + encodeURIComponent(packageName);
+        });
+      }
+    });
+
+    // Read More buttons
+    const readMoreButtons = document.querySelectorAll('a[href="#"]:contains("Read More")');
+    readMoreButtons.forEach(button => {
+      if (button.textContent.includes('Read More')) {
+        button.addEventListener('click', function(e) {
+          e.preventDefault();
+          const packageName = this.closest('.package-box').querySelector('h4').textContent;
+          const location = this.closest('.package-box').querySelector('.flex-fill').textContent.trim();
+          alert(`Package Details for ${packageName} (${location}):\n\nThis package includes:\n• Accommodation\n• Meals\n• Transportation\n• Guide services\n• All activities mentioned\n\nFor more detailed information, please contact us!`);
+        });
+      }
+    });
+
+  // Initialize search functionality
+  function initializeSearch() {
+    // Search data
+    // (Removed legacy alert-based search UI)
+  }
+
+    // Newsletter signup
+    const newsletterButton = document.querySelector('footer .btn-success');
+    if (newsletterButton && newsletterButton.textContent.includes('Signup')) {
+      newsletterButton.addEventListener('click', function(e) {
+        e.preventDefault();
+        const emailInput = document.querySelector('footer input[type="email"]');
+        const email = emailInput.value.trim();
+        if (email) {
+          alert(`Thank you for subscribing to our newsletter!\n\nEmail: ${email}\n\nYou will receive travel updates and special offers.`);
+          emailInput.value = '';
+        } else {
+          alert('Please enter a valid email address.');
+        }
+      });
+    }
+
+    // Booking form submission
+    const bookingForm = document.querySelector('.booking-section form');
+    if (bookingForm) {
+      bookingForm.addEventListener('submit', function(e) {
+        e.preventDefault();
+        const formData = new FormData(this);
+        const name = this.querySelector('input[placeholder="Your Name"]').value;
+        const email = this.querySelector('input[placeholder="Your Email"]').value;
+        const date = this.querySelector('input[placeholder="Date & Time"]').value;
+        const place = this.querySelector('select').value;
+        const request = this.querySelector('textarea').value;
+        
+        if (name && email && date && place && request) {
+          alert(`Booking Request Submitted!\n\nName: ${name}\nEmail: ${email}\nDate: ${date}\nPlace: ${place}\nRequest: ${request}\n\nWe will contact you soon to confirm your booking.`);
+          this.reset();
+        } else {
+          alert('Please fill in all fields to submit your booking request.');
+        }
+      });
+    }
+  });
+</script>
+
+<script>
+  // Load active packages dynamically into the home section
+  document.addEventListener('DOMContentLoaded', async function () {
+    try {
+      const res = await fetch('packages_api.php?limit=6');
+      const data = await res.json();
+      if (!data.success) return;
+      const container = document.getElementById('home-dynamic-packages');
+      if (!container) return;
+      const items = (data.packages || []).map(function(p){
+        const img = p.image_path && p.image_path.length ? p.image_path : 'images/package1.jpg';
+        const price = Number(p.price).toLocaleString('en-US', { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+        const desc = (p.description || '').toString();
+        return `
+          <div class="col-md-6 col-lg-4">
+            <div class="package-box bg-white shadow-sm rounded overflow-hidden">
+              <img src="${img}" class="img-fluid w-100" alt="${p.location || 'Package'}">
+              <div class="d-flex border-top border-bottom text-center">
+                <div class="flex-fill py-2"><i class="fa-solid fa-location-dot text-success me-1"></i> ${p.location}</div>
+                <div class="flex-fill py-2 border-start border-end"><i class="fa-solid fa-calendar-days text-success me-1"></i> ${p.duration_days} days</div>
+                <div class="flex-fill py-2"><i class="fa-solid fa-user text-success me-1"></i> ${p.group_size} Person</div>
+              </div>
+              <div class="p-4 text-center">
+                <h4 class="fw-bold mb-2">৳${price}</h4>
+                <div class="text-success mb-2">
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                  <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-muted">${desc ? desc.substring(0, 120) + (desc.length > 120 ? '…' : '') : ''}</p>
+                <div class="d-flex justify-content-center gap-2">
+                  <a href="package_detail.php?id=${encodeURIComponent(p.id)}" class="btn btn-sm btn-success">Read More</a>
+                  <a href="booking.php?package_id=${encodeURIComponent(p.id)}" class="btn btn-sm btn-success">Book Now</a>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+      container.innerHTML = items;
+    } catch (e) {
+      // ignore
+    }
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

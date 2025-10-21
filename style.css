@@ -1,0 +1,703 @@
+/* CSS Variables for Theme System */
+:root {
+  /* Light Theme (Default) */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8f9fa;
+  --bg-tertiary: #ffffff;
+  --text-primary: #000000;
+  --text-secondary: #555555;
+  --text-muted: #6c757d;
+  --border-color: #dee2e6;
+  --shadow-color: rgba(0, 0, 0, 0.1);
+  --navbar-bg: #ffffff;
+  --card-bg: #ffffff;
+  --hero-overlay: rgba(0, 0, 0, 0.5);
+  --footer-bg: #222222;
+  --input-bg: #ffffff;
+  --input-border: #ced4da;
+  --chat-bg: #f8f9fa;
+  --chat-bubble-user: #0d6efd;
+  --chat-bubble-ai: #f1f1f1;
+}
+
+[data-theme="dark"] {
+  /* Dark Theme */
+  --bg-primary: #1a1a1a;
+  --bg-secondary: #2d2d2d;
+  --bg-tertiary: #3a3a3a;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e0e0;
+  --text-muted: #b0b0b0;
+  --border-color: #404040;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+  --navbar-bg: #2d2d2d;
+  --card-bg: #3a3a3a;
+  --hero-overlay: rgba(0, 0, 0, 0.7);
+  --footer-bg: #1a1a1a;
+  --input-bg: #3a3a3a;
+  --input-border: #555555;
+  --chat-bg: #2d2d2d;
+  --chat-bubble-user: #0d6efd;
+  --chat-bubble-ai: #404040;
+}
+
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+
+/* Navbar */
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  transition: background-color 0.3s ease;
+}
+
+.navbar .btn-success {
+  background-color: #7dbd24;
+  border: none;
+}
+
+.navbar .btn-success:hover {
+  background-color: #6aae1e;
+}
+
+.navbar .nav-link {
+  color: var(--text-primary) !important;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #7dbd24 !important;
+}
+
+.navbar .navbar-brand {
+  color: #7dbd24 !important;
+}
+
+#theme-toggle {
+  border-color: var(--border-color);
+  color: var(--text-primary);
+  background-color: transparent;
+  transition: all 0.3s ease;
+}
+
+#theme-toggle:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-primary);
+}
+
+
+/* Hero Section  */
+.hero-section {
+    height: 100vh;
+    background: url('images/hero-bg-img.jpg') center/cover no-repeat;
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top:0; left:0; right:0; bottom:0;
+    background-color: var(--hero-overlay);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+}
+
+.hero-section h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+}
+
+.hero-search {
+    max-width: 600px;
+    width: 100%;
+}
+
+.hero-search input::placeholder {
+    color: #999;
+}
+
+.hero-search .btn-success {
+    background-color: #7dbd24;
+    border-color: #7dbd24;
+    font-weight: 600;
+}
+
+.hero-search .btn-success:hover {
+    background-color: #6aae1e;
+    border-color: #6aae1e;
+}
+
+/* ABOUT US  */
+.section-subtitle {
+  display: inline-block;
+  padding-left: 0.5rem;
+  position: relative;
+}
+
+.section-subtitle::after {
+  top: 60%;
+  left: -15px;
+}
+
+/* Feature list spacing */
+.feature-list li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+.fa-arrow-right{
+    color: #28a745;
+    margin-right: 2px;
+}
+
+
+/* Services Section */
+.section-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section-title h6 {
+  color: #7dbd24;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.section-title h2 {
+  font-weight: bold;
+}
+
+.service-box {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 30px var(--shadow-color);
+  transition: all 0.3s ease;
+  height: 100%;
+  color: var(--text-primary);
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 40px var(--shadow-color);
+}
+
+.service-box i {
+  font-size: 2rem;
+  color: #7dbd24;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+.service-box h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.service-box p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+}
+
+/* Destinations Section */
+.destination-box {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.destination-box img {
+  transition: transform 0.3s ease;
+}
+
+.destination-box:hover img {
+  transform: scale(1.05);
+}
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+/* Packages Section */
+.row.g-4 > [class*="col-"] {
+  display: flex;
+}
+
+.package-box {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.package-box img {
+  height: 250px;
+  object-fit: cover;
+}
+
+.package-box .p-4 {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+}
+
+/* Clamp description to 3 lines and reserve space to keep equal heights */
+.package-box .p-4 p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  min-height: 4.8em; /* ~3 lines at default line-height */
+}
+
+/* Keep action buttons aligned to bottom for consistent card height */
+.package-box .p-4 .d-flex.justify-content-center.gap-2 {
+  margin-top: auto;
+}
+
+.package-box .btn-success {
+  background-color: #7dbd24;
+  border-color: #7dbd24;
+}
+
+.package-box .btn-success:hover {
+  background-color: #6aae1e;
+  border-color: #6aae1e;
+}
+
+.package-box i {
+  font-size: 0.9rem;
+}
+
+/* booking */
+
+.booking-section {
+  background: url('images/booking-bg.jpg') center center / cover no-repeat;
+  position: relative;
+  z-index: 1;
+}
+
+.booking-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-color: var(--hero-overlay);
+  z-index: -1;
+}
+
+.booking-section .form-control,
+.booking-section .form-select,
+.booking-section textarea {
+  border-radius: 5px;
+  border: 1px solid var(--input-border);
+  box-shadow: none;
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+}
+
+/* Booking form should always have white text since it's on dark background */
+.booking-section .form-control,
+.booking-section .form-select,
+.booking-section textarea {
+  background-color: rgba(255, 255, 255, 0.9) !important;
+  color: #000 !important;
+  border-color: #ccc !important;
+}
+
+.booking-section .form-control::placeholder,
+.booking-section textarea::placeholder {
+  color: #666 !important;
+}
+
+.booking-section .form-control:focus,
+.booking-section .form-select:focus,
+.booking-section textarea:focus {
+  border-color: #7dbd24;
+  box-shadow: 0 0 0 0.25rem rgba(125, 189, 36, 0.25);
+}
+
+
+/* Guides Section */
+section.py-5 img {
+    transition: transform 0.3s;
+}
+section.py-5 img:hover {
+    transform: scale(1.1);
+}
+
+/* Team card images - ensure consistent sizing */
+.team-card img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: 0 auto;
+    display: block;
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: var(--footer-bg);
+}
+footer h5 {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: white !important;
+}
+footer a {
+    color: white !important;
+    text-decoration: none;
+}
+footer a:hover {
+    color: #28a745 !important;
+}
+footer p {
+    color: white !important;
+}
+footer input {
+    color: #000 !important;
+    background-color: white !important;
+    border-color: #ccc !important;
+}
+
+footer input::placeholder {
+    color: #666 !important;
+}
+footer img {
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+/* Chatbot Container */
+.chatbot-container {
+  width: 380px;
+  height: 490px;
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  background-color: var(--card-bg);
+  border-radius: 10px;
+  overflow: hidden;
+  display: none;
+  flex-direction: column;
+  z-index: 1050;
+  border: 1px solid var(--border-color);
+}
+
+.chat-header {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.chat-body {
+  width: 370px;
+  flex: 1;
+  overflow-y: auto;
+  display: inline;
+  background-color: var(--chat-bg);
+}
+
+.chat-footer input {
+  font-size: 14px;
+}
+
+.bot-message p {
+  background-color: #e9ecef;
+  padding: 10px 15px;
+  border-radius: 10px;
+  max-width: 90%;
+}
+
+.user-message button {
+  max-width: 90%;
+}
+
+/* Theme Toggle Button */
+.theme-toggle-button {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  z-index: 1050;
+  border-color: var(--border-color);
+  color: var(--text-primary);
+  background-color: var(--card-bg);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle-button:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-primary);
+  transform: scale(1.1);
+}
+
+/* Mobile positioning for theme toggle button */
+@media (max-width: 768px) {
+  .theme-toggle-button {
+    top: 80px; /* Position below the navbar */
+    right: 20px;
+  }
+}
+
+/* Floating Toggle Button */
+.chat-toggle-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  z-index: 1050;
+}
+.chat-bubble {
+  padding: 10px 15px;
+  border-radius: 15px;
+  max-width: 90%;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  margin-bottom: 8px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.user-bubble {
+  background-color: #0d6efd; /* blue */
+  color: white;
+  margin-left: auto; /* right-aligned */
+  border-bottom-right-radius: 0;
+}
+
+.ai-bubble {
+  background-color: var(--chat-bubble-ai);
+  color: var(--text-primary);
+  margin-right: auto; /* left-aligned */
+  border-bottom-left-radius: 0;
+  width: 300px;
+}
+
+/* Theme-specific section backgrounds */
+.bg-light {
+  background-color: var(--bg-secondary) !important;
+}
+
+.bg-white {
+  background-color: var(--bg-primary) !important;
+}
+
+/* Text color adjustments for theme */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+}
+
+/* Hero section text should always be white */
+.hero-section h1,
+.hero-section p,
+.hero-section .lead {
+  color: white !important;
+}
+
+/* Booking section text should always be white */
+.booking-section h6,
+.booking-section h2,
+.booking-section p,
+.booking-section .btn-outline-light {
+  color: white !important;
+}
+
+.booking-section .btn-outline-light {
+  border-color: white !important;
+}
+
+.booking-section .btn-outline-light:hover {
+  background-color: white !important;
+  color: #000 !important;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted) !important;
+}
+
+/* Form elements */
+.form-control, .form-select {
+  background-color: white !important;
+  border-color: #ccc !important;
+  color: #000 !important;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: white !important;
+  border-color: #7dbd24 !important;
+  color: #000 !important;
+  box-shadow: 0 0 0 0.25rem rgba(125, 189, 36, 0.25) !important;
+}
+
+.form-control::placeholder {
+  color: #666 !important;
+}
+
+/* Cards and boxes */
+.card, .team-card {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+  color: var(--text-primary);
+}
+
+/* Login & Registration Page Styles */
+.login-section, .register-section {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-primary) 100%);
+}
+
+.login-card, .register-card {
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.login-card:hover, .register-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px var(--shadow-color) !important;
+}
+
+.input-group-text {
+  background-color: var(--bg-secondary) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-muted) !important;
+}
+
+.form-control {
+  background-color: white !important;
+  border-color: #ccc !important;
+  color: #000 !important;
+}
+
+.form-control:focus {
+  background-color: white !important;
+  border-color: #7dbd24 !important;
+  color: #000 !important;
+  box-shadow: 0 0 0 0.25rem rgba(125, 189, 36, 0.25) !important;
+}
+
+.divider {
+  position: relative;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: var(--border-color);
+}
+
+.divider-text {
+  background-color: var(--bg-primary);
+  padding: 0 15px;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.btn-outline-secondary {
+  border-color: var(--border-color);
+  color: var(--text-primary);
+  transition: all 0.3s ease;
+}
+
+.btn-outline-secondary:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--text-primary);
+  color: var(--text-primary);
+}
+
+/* Password Strength Indicator */
+.password-strength {
+  margin-top: 8px;
+}
+
+.progress {
+  background-color: var(--bg-secondary);
+  border-radius: 2px;
+}
+
+.progress-bar {
+  transition: all 0.3s ease;
+}
+
+/* Form Select Styling */
+.form-select {
+  background-color: white !important;
+  border-color: #ccc !important;
+  color: #000 !important;
+}
+
+.form-select:focus {
+  background-color: white !important;
+  border-color: #7dbd24 !important;
+  color: #000 !important;
+  box-shadow: 0 0 0 0.25rem rgba(125, 189, 36, 0.25) !important;
+}
+
+/* Date Input Styling */
+input[type="date"] {
+  color: #000 !important;
+  background-color: white !important;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(0);
+}
+
+/* Checkbox Styling */
+.form-check-input:checked {
+  background-color: #7dbd24;
+  border-color: #7dbd24;
+}
+
+.form-check-input:focus {
+  border-color: #7dbd24;
+  box-shadow: 0 0 0 0.25rem rgba(125, 189, 36, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    .hero-section p {
+        font-size: 1rem;
+    }
+    .input-group.w-50 {
+        width: 100% !important;
+    }
+    
+    .login-card {
+        margin: 20px;
+        padding: 30px !important;
+    }
+}
